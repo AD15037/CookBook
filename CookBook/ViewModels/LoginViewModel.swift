@@ -12,6 +12,7 @@ class LoginViewModel: ObservableObject {
     @Published var presentRegisterView = false
     @Published var email = ""
     @Published var password = ""
+    @Published var showPassword = false
     
 }
 

@@ -20,13 +20,37 @@ struct LoginView: View {
                 .textFieldStyle(AuthTextFieldStyle())
             Text("Password")
                 .font(.system(size: 15))
-            SecureField("Password", text: $viewModel.password)
-                .font(.system(size: 14))
-            Rectangle()
-                .fill(Color.border)
-                .frame(height: 1)
-                .padding(.bottom, 15)
-            
+            if viewModel.showPassword {
+                TextField("Password", text: $viewModel.password)
+                    .textFieldStyle(AuthTextFieldStyle())
+                    .overlay(alignment: .trailing) {
+                        Button {
+                            viewModel.showPassword = false
+                        } label: {
+                            Image(systemName: "eye")
+                                .foregroundStyle(.black)
+                                .padding(.bottom)
+                        }
+                    }
+            } else {
+                VStack {
+                    SecureField("Password", text: $viewModel.password)
+                        .font(.system(size: 14))
+                    Rectangle()
+                        .fill(Color.border)
+                        .frame(height: 1)
+                        .padding(.bottom, 15)
+                }
+                .overlay(alignment: .trailing) {
+                    Button {
+                        viewModel.showPassword = true
+                    } label: {
+                        Image(systemName: "eye.slash")
+                            .foregroundStyle(.black)
+                            .padding(.bottom)
+                    }
+                }
+            }
             Button {
                 
             } label: {
