@@ -15,7 +15,9 @@ struct LoginView: View {
         VStack(alignment: .leading) {
             Text("Email")
                 .font(.system(size: 15))
-            AuthTextFieldView(inputTextField: $viewModel.email)
+            TextField("Email", text: $viewModel.email)
+                .keyboardType(.emailAddress)
+                .textFieldStyle(AuthTextFieldStyle())
             Text("Password")
                 .font(.system(size: 15))
             SecureField("Password", text: $viewModel.password)
@@ -63,20 +65,4 @@ struct LoginView: View {
     LoginView()
 }
 
-struct AuthTextFieldView: View {
-    
-    @Binding var inputTextField: String
-    
-    var body: some View {
-        VStack {
-            TextField("Email", text: $inputTextField)
-                .font(.system(size: 14))
-                .keyboardType(.emailAddress)
-                .textInputAutocapitalization(.never)
-            Rectangle()
-                .fill(Color.border)
-                .frame(height: 1)
-                .padding(.bottom, 15)
-        }
-    }
-}
+
