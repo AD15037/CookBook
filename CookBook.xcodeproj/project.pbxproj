@@ -19,6 +19,8 @@
 		8E4B40A12E9FAEDB004210FE /* AuthTextFieldStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4B40A02E9FAEDB004210FE /* AuthTextFieldStyle.swift */; };
 		8E5A43DD2EA0CD8B002D0716 /* PasswordComponentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43DC2EA0CD8B002D0716 /* PasswordComponentView.swift */; };
 		8E5A43DF2EA100C3002D0716 /* RegisterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43DE2EA100C3002D0716 /* RegisterViewModel.swift */; };
+		8E5A43E22EA1075D002D0716 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43E12EA1075D002D0716 /* SessionManager.swift */; };
+		8E5A43E42EA1084D002D0716 /* SessionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43E32EA1084D002D0716 /* SessionState.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -35,6 +37,8 @@
 		8E4B40A02E9FAEDB004210FE /* AuthTextFieldStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthTextFieldStyle.swift; sourceTree = "<group>"; };
 		8E5A43DC2EA0CD8B002D0716 /* PasswordComponentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordComponentView.swift; sourceTree = "<group>"; };
 		8E5A43DE2EA100C3002D0716 /* RegisterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewModel.swift; sourceTree = "<group>"; };
+		8E5A43E12EA1075D002D0716 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
+		8E5A43E32EA1084D002D0716 /* SessionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionState.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -68,6 +72,7 @@
 		20FA15492B9A788F00C835F0 /* CookBook */ = {
 			isa = PBXGroup;
 			children = (
+				8E5A43E02EA1073F002D0716 /* Managers */,
 				8E4B409F2E9FAE83004210FE /* Components */,
 				8E4B409A2E9F9198004210FE /* ViewModels */,
 				20FA157E2B9B41B700C835F0 /* Views */,
@@ -99,6 +104,7 @@
 			isa = PBXGroup;
 			children = (
 				20FA15DE2B9BC4C100C835F0 /* Receipe.swift */,
+				8E5A43E32EA1084D002D0716 /* SessionState.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -129,6 +135,14 @@
 				8E5A43DC2EA0CD8B002D0716 /* PasswordComponentView.swift */,
 			);
 			path = Components;
+			sourceTree = "<group>";
+		};
+		8E5A43E02EA1073F002D0716 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				8E5A43E12EA1075D002D0716 /* SessionManager.swift */,
+			);
+			path = Managers;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -211,9 +225,11 @@
 				8E4B40A12E9FAEDB004210FE /* AuthTextFieldStyle.swift in Sources */,
 				8E4B40992E9F8BA1004210FE /* LoginView.swift in Sources */,
 				8E4B409E2E9F92AA004210FE /* RegisterView.swift in Sources */,
+				8E5A43E42EA1084D002D0716 /* SessionState.swift in Sources */,
 				8E4B409C2E9F91AE004210FE /* LoginViewModel.swift in Sources */,
 				20FA154B2B9A788F00C835F0 /* CookBookApp.swift in Sources */,
 				8E5A43DF2EA100C3002D0716 /* RegisterViewModel.swift in Sources */,
+				8E5A43E22EA1075D002D0716 /* SessionManager.swift in Sources */,
 				8E5A43DD2EA0CD8B002D0716 /* PasswordComponentView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

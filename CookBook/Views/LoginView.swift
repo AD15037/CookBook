@@ -10,6 +10,7 @@ import SwiftUI
 struct LoginView: View {
     
     @StateObject var viewModel = LoginViewModel()
+    @EnvironmentObject var sessionManager: SessionManager
     
     var body: some View {
         VStack(alignment: .leading) {
@@ -22,7 +23,7 @@ struct LoginView: View {
                 .font(.system(size: 15))
             PasswordComponentView(showPassword: $viewModel.showPassword, password: $viewModel.password)         //Isko Component banayaa because If condition(Binding something) thee to isse TextFieldStyle nahi banaa sakte the
             Button {
-                
+                sessionManager.sessionState = .loggedIn
             } label: {
                 Text("Login")
                     .font(.system(size: 15, weight: .semibold))
@@ -42,7 +43,6 @@ struct LoginView: View {
                     Text("Register Now")
                         .font(.system(size: 14, weight: .semibold))
                 }
-
                 Spacer()
             }
             .padding(.top, 20)
@@ -56,6 +56,7 @@ struct LoginView: View {
 
 #Preview {
     LoginView()
+        .environmentObject(SessionManager())
 }
 
 
