@@ -32,7 +32,6 @@ struct LoginView: View {
                     .background(Color.green)
                     .clipShape(RoundedRectangle(cornerRadius: 8))
             }
-            
             HStack {
                 Spacer()
                 Text("Don't have an account?")
