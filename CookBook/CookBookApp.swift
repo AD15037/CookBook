@@ -21,7 +21,6 @@ struct CookBookApp: App {
                 LoginView()
                     .environmentObject(sessionManager)
             }
-            HomeView()
         }
     }
 }

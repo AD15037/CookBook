@@ -17,6 +17,7 @@
 		8E4B409C2E9F91AE004210FE /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4B409B2E9F91AE004210FE /* LoginViewModel.swift */; };
 		8E4B409E2E9F92AA004210FE /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4B409D2E9F92AA004210FE /* RegisterView.swift */; };
 		8E4B40A12E9FAEDB004210FE /* AuthTextFieldStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4B40A02E9FAEDB004210FE /* AuthTextFieldStyle.swift */; };
+		8E4EE0302EA24E1000E9AE41 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4EE02F2EA24E1000E9AE41 /* HomeViewModel.swift */; };
 		8E5A43DD2EA0CD8B002D0716 /* PasswordComponentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43DC2EA0CD8B002D0716 /* PasswordComponentView.swift */; };
 		8E5A43DF2EA100C3002D0716 /* RegisterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43DE2EA100C3002D0716 /* RegisterViewModel.swift */; };
 		8E5A43E22EA1075D002D0716 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43E12EA1075D002D0716 /* SessionManager.swift */; };
@@ -35,6 +36,7 @@
 		8E4B409B2E9F91AE004210FE /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
 		8E4B409D2E9F92AA004210FE /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
 		8E4B40A02E9FAEDB004210FE /* AuthTextFieldStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthTextFieldStyle.swift; sourceTree = "<group>"; };
+		8E4EE02F2EA24E1000E9AE41 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
 		8E5A43DC2EA0CD8B002D0716 /* PasswordComponentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordComponentView.swift; sourceTree = "<group>"; };
 		8E5A43DE2EA100C3002D0716 /* RegisterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewModel.swift; sourceTree = "<group>"; };
 		8E5A43E12EA1075D002D0716 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
@@ -124,6 +126,7 @@
 			children = (
 				8E4B409B2E9F91AE004210FE /* LoginViewModel.swift */,
 				8E5A43DE2EA100C3002D0716 /* RegisterViewModel.swift */,
+				8E4EE02F2EA24E1000E9AE41 /* HomeViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -227,6 +230,7 @@
 				8E4B409E2E9F92AA004210FE /* RegisterView.swift in Sources */,
 				8E5A43E42EA1084D002D0716 /* SessionState.swift in Sources */,
 				8E4B409C2E9F91AE004210FE /* LoginViewModel.swift in Sources */,
+				8E4EE0302EA24E1000E9AE41 /* HomeViewModel.swift in Sources */,
 				20FA154B2B9A788F00C835F0 /* CookBookApp.swift in Sources */,
 				8E5A43DF2EA100C3002D0716 /* RegisterViewModel.swift in Sources */,
 				8E5A43E22EA1075D002D0716 /* SessionManager.swift in Sources */,
