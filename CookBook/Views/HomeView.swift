@@ -21,6 +21,7 @@ struct HomeView: View {
             Text(receipe.name)
                 .lineLimit(1)
                 .font(.system(size: 15, weight: .semibold))
+                .foregroundStyle(.black)
         }
     }
     
@@ -42,7 +43,11 @@ struct HomeView: View {
                 HStack(spacing: spacing) {
                     
                     ForEach(0...2, id: \.self) { index in
-                        ReceipeRow(receipe: Receipe.mockReceipes[index])
+                        NavigationLink {
+                            ReceipeDetailView(receipe: Receipe.mockReceipes[index])
+                        } label: {
+                            ReceipeRow(receipe: Receipe.mockReceipes[index])
+                        }
                     }
                 }
                 .padding(.horizontal, padding)

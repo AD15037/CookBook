@@ -22,6 +22,7 @@
 		8E5A43DF2EA100C3002D0716 /* RegisterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43DE2EA100C3002D0716 /* RegisterViewModel.swift */; };
 		8E5A43E22EA1075D002D0716 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43E12EA1075D002D0716 /* SessionManager.swift */; };
 		8E5A43E42EA1084D002D0716 /* SessionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43E32EA1084D002D0716 /* SessionState.swift */; };
+		8EC386FB2EA39EB900461B20 /* ReceipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC386FA2EA39EB900461B20 /* ReceipeDetailView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -41,6 +42,7 @@
 		8E5A43DE2EA100C3002D0716 /* RegisterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewModel.swift; sourceTree = "<group>"; };
 		8E5A43E12EA1075D002D0716 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
 		8E5A43E32EA1084D002D0716 /* SessionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionState.swift; sourceTree = "<group>"; };
+		8EC386FA2EA39EB900461B20 /* ReceipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceipeDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -117,6 +119,7 @@
 				20FA15DA2B9BC32B00C835F0 /* HomeView.swift */,
 				8E4B40982E9F8BA1004210FE /* LoginView.swift */,
 				8E4B409D2E9F92AA004210FE /* RegisterView.swift */,
+				8EC386FA2EA39EB900461B20 /* ReceipeDetailView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -231,6 +234,7 @@
 				8E5A43E42EA1084D002D0716 /* SessionState.swift in Sources */,
 				8E4B409C2E9F91AE004210FE /* LoginViewModel.swift in Sources */,
 				8E4EE0302EA24E1000E9AE41 /* HomeViewModel.swift in Sources */,
+				8EC386FB2EA39EB900461B20 /* ReceipeDetailView.swift in Sources */,
 				20FA154B2B9A788F00C835F0 /* CookBookApp.swift in Sources */,
 				8E5A43DF2EA100C3002D0716 /* RegisterViewModel.swift in Sources */,
 				8E5A43E22EA1075D002D0716 /* SessionManager.swift in Sources */,
