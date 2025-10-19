@@ -10,5 +10,6 @@ import Foundation
 class HomeViewModel: ObservableObject {
     
     @Published var showSignOutAlert = false
+    @Published var showAddReceipeView = false
     
 }

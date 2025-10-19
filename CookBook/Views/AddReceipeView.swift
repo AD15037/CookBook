@@ -9,9 +9,7 @@ import SwiftUI
 
 struct AddReceipeView: View {
     
-    @State private var receipeName = ""
-    @State private var preparationTime = 0
-    @State private var instructions = ""
+    @StateObject var viewModel = AddReceipeViewModel()
     
     var body: some View {
         VStack(alignment: .leading) {
@@ -27,14 +25,14 @@ struct AddReceipeView: View {
             Text("Receipe Name")
                 .font(.system(size: 15, weight: .semibold))
                 .padding(.top)
-            TextField("", text: $receipeName)
+            TextField("", text: $viewModel.receipeName)
                 .textFieldStyle(CapsuleTextFieldStyle())
                 .autocorrectionDisabled()
                 .textInputAutocapitalization(.never)
             Text("Preparation Time")
                 .font(.system(size: 15, weight: .semibold))
                 .padding(.top)
-            Picker(selection: $preparationTime) {
+            Picker(selection: $viewModel.preparationTime) {
                 ForEach(0...120, id: \.self) { time in
                     if time % 5 == 0{
                         Text("\(time) minutes")
@@ -48,7 +46,7 @@ struct AddReceipeView: View {
             Text("Cooking Instructions")
                 .font(.system(size: 15, weight: .semibold))
                 .padding(.top)
-            TextEditor(text: $instructions)
+            TextEditor(text: $viewModel.instructions)
                 .frame(height: 150)
                 .background(Color.primaryFormEntry)
                 .scrollContentBackground(.hidden)

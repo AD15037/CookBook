@@ -52,6 +52,14 @@ struct HomeView: View {
                 }
                 .padding(.horizontal, padding)
                 Spacer()
+                Button {
+                    viewModel.showAddReceipeView = true
+                } label: {
+                    Text("Add Receipe")
+                }
+                .buttonStyle(PrimaryButtonStyle())
+                .padding(.horizontal)
+
             }
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
@@ -73,6 +81,9 @@ struct HomeView: View {
                     
                 }
             }
+        }
+        .sheet(isPresented: $viewModel.showAddReceipeView) {
+            AddReceipeView()
         }
     }
     
