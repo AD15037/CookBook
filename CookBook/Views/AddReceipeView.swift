@@ -56,9 +56,9 @@ struct AddReceipeView: View {
             Button {
                 
             } label: {
-                
+                Text("Add Receipe")
             }
-
+            .buttonStyle(PrimaryButtonStyle())
             Spacer()
         }
         .padding(.horizontal)

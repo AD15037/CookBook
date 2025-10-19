@@ -26,13 +26,8 @@ struct LoginView: View {
                 sessionManager.sessionState = .loggedIn
             } label: {
                 Text("Login")
-                    .font(.system(size: 15, weight: .semibold))
-                    .padding(12)
-                    .foregroundStyle(Color.white)
-                    .frame(maxWidth: .infinity)
-                    .background(Color.green)
-                    .clipShape(RoundedRectangle(cornerRadius: 8))
             }
+            .buttonStyle(PrimaryButtonStyle())
             HStack {
                 Spacer()
                 Text("Don't have an account?")
