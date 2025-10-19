@@ -22,7 +22,9 @@
 		8E5A43DF2EA100C3002D0716 /* RegisterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43DE2EA100C3002D0716 /* RegisterViewModel.swift */; };
 		8E5A43E22EA1075D002D0716 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43E12EA1075D002D0716 /* SessionManager.swift */; };
 		8E5A43E42EA1084D002D0716 /* SessionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43E32EA1084D002D0716 /* SessionState.swift */; };
+		8E6365C12EA4E876001A19A9 /* CapsuleTextFieldStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E6365C02EA4E876001A19A9 /* CapsuleTextFieldStyle.swift */; };
 		8EC386FB2EA39EB900461B20 /* ReceipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC386FA2EA39EB900461B20 /* ReceipeDetailView.swift */; };
+		8EC386FD2EA3A82100461B20 /* AddReceipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC386FC2EA3A82100461B20 /* AddReceipeView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -42,7 +44,9 @@
 		8E5A43DE2EA100C3002D0716 /* RegisterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewModel.swift; sourceTree = "<group>"; };
 		8E5A43E12EA1075D002D0716 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
 		8E5A43E32EA1084D002D0716 /* SessionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionState.swift; sourceTree = "<group>"; };
+		8E6365C02EA4E876001A19A9 /* CapsuleTextFieldStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapsuleTextFieldStyle.swift; sourceTree = "<group>"; };
 		8EC386FA2EA39EB900461B20 /* ReceipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceipeDetailView.swift; sourceTree = "<group>"; };
+		8EC386FC2EA3A82100461B20 /* AddReceipeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddReceipeView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -120,6 +124,7 @@
 				8E4B40982E9F8BA1004210FE /* LoginView.swift */,
 				8E4B409D2E9F92AA004210FE /* RegisterView.swift */,
 				8EC386FA2EA39EB900461B20 /* ReceipeDetailView.swift */,
+				8EC386FC2EA3A82100461B20 /* AddReceipeView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -139,6 +144,7 @@
 			children = (
 				8E4B40A02E9FAEDB004210FE /* AuthTextFieldStyle.swift */,
 				8E5A43DC2EA0CD8B002D0716 /* PasswordComponentView.swift */,
+				8E6365C02EA4E876001A19A9 /* CapsuleTextFieldStyle.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -230,8 +236,10 @@
 				20FA15DB2B9BC32B00C835F0 /* HomeView.swift in Sources */,
 				8E4B40A12E9FAEDB004210FE /* AuthTextFieldStyle.swift in Sources */,
 				8E4B40992E9F8BA1004210FE /* LoginView.swift in Sources */,
+				8E6365C12EA4E876001A19A9 /* CapsuleTextFieldStyle.swift in Sources */,
 				8E4B409E2E9F92AA004210FE /* RegisterView.swift in Sources */,
 				8E5A43E42EA1084D002D0716 /* SessionState.swift in Sources */,
+				8EC386FD2EA3A82100461B20 /* AddReceipeView.swift in Sources */,
 				8E4B409C2E9F91AE004210FE /* LoginViewModel.swift in Sources */,
 				8E4EE0302EA24E1000E9AE41 /* HomeViewModel.swift in Sources */,
 				8EC386FB2EA39EB900461B20 /* ReceipeDetailView.swift in Sources */,
