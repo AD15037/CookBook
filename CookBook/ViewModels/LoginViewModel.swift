@@ -6,13 +6,15 @@
 //
 
 import Foundation
+import SwiftUI
 
-class LoginViewModel: ObservableObject {
+@Observable
+class LoginViewModel {
     
-    @Published var presentRegisterView = false
-    @Published var email = ""
-    @Published var password = ""
-    @Published var showPassword = false
+    var presentRegisterView = false
+    var email = ""
+    var password = ""
+    var showPassword = false
     
 }
 

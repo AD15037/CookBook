@@ -6,9 +6,11 @@
 //
 
 import Foundation
+import SwiftUI
 
-class SessionManager: ObservableObject {
+@Observable
+class SessionManager {
     
-    @Published var sessionState: SessionState = .loggedOut
+    var sessionState: SessionState = .loggedOut
     
 }

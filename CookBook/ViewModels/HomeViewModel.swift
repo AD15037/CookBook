@@ -6,10 +6,12 @@
 //
 
 import Foundation
+import SwiftUI
 
-class HomeViewModel: ObservableObject {
+@Observable
+class HomeViewModel {
     
-    @Published var showSignOutAlert = false
-    @Published var showAddReceipeView = false
+    var showSignOutAlert = false
+    var showAddReceipeView = false
     
 }

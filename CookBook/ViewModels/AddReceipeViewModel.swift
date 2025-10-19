@@ -6,11 +6,13 @@
 //
 
 import Foundation
+import SwiftUI
 
-class AddReceipeViewModel: ObservableObject {
+@Observable
+class AddReceipeViewModel {
     
-    @Published var receipeName = ""
-    @Published var preparationTime = 0
-    @Published var instructions = ""
+    var receipeName = ""
+    var preparationTime = 0
+    var instructions = ""
     
 }

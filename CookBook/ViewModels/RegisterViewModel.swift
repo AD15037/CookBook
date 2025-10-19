@@ -6,12 +6,14 @@
 //
 
 import Foundation
+import SwiftUI
 
-class RegisterViewModel: ObservableObject {
+@Observable
+class RegisterViewModel {
     
-    @Published var username = ""
-    @Published var email = ""
-    @Published var showPassword = false
-    @Published var password = ""
+    var username = ""
+    var email = ""
+    var showPassword = false
+    var password = ""
     
 }
