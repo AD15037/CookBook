@@ -27,6 +27,7 @@
 		8E6365C52EA521CC001A19A9 /* AddReceipeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E6365C42EA521CC001A19A9 /* AddReceipeViewModel.swift */; };
 		8EC386FB2EA39EB900461B20 /* ReceipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC386FA2EA39EB900461B20 /* ReceipeDetailView.swift */; };
 		8EC386FD2EA3A82100461B20 /* AddReceipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC386FC2EA3A82100461B20 /* AddReceipeView.swift */; };
+		8EE827242EA64F2F006E7BDC /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8EE827232EA64F2F006E7BDC /* GoogleService-Info.plist */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -51,6 +52,7 @@
 		8E6365C42EA521CC001A19A9 /* AddReceipeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddReceipeViewModel.swift; sourceTree = "<group>"; };
 		8EC386FA2EA39EB900461B20 /* ReceipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceipeDetailView.swift; sourceTree = "<group>"; };
 		8EC386FC2EA3A82100461B20 /* AddReceipeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddReceipeView.swift; sourceTree = "<group>"; };
+		8EE827232EA64F2F006E7BDC /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -90,6 +92,7 @@
 				20FA157E2B9B41B700C835F0 /* Views */,
 				20FA156F2B9B333500C835F0 /* Models */,
 				20FA154A2B9A788F00C835F0 /* CookBookApp.swift */,
+				8EE827232EA64F2F006E7BDC /* GoogleService-Info.plist */,
 				20FA154E2B9A789000C835F0 /* Assets.xcassets */,
 				20FA15502B9A789000C835F0 /* Preview Content */,
 				20FA157C2B9B344500C835F0 /* Colors.xcassets */,
@@ -226,6 +229,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				20FA15522B9A789000C835F0 /* Preview Assets.xcassets in Resources */,
+				8EE827242EA64F2F006E7BDC /* GoogleService-Info.plist in Resources */,
 				20FA157D2B9B344500C835F0 /* Colors.xcassets in Resources */,
 				20FA154F2B9A789000C835F0 /* Assets.xcassets in Resources */,
 			);
@@ -388,7 +392,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"CookBook/Preview Content\"";
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = U93BDC786S;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -401,7 +405,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.gwinyai.CookBook;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AtharvDwivedi.CookBook;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -417,7 +421,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"CookBook/Preview Content\"";
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = U93BDC786S;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -430,7 +434,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.gwinyai.CookBook;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AtharvDwivedi.CookBook;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
