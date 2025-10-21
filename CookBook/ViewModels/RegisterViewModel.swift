@@ -7,6 +7,7 @@
 
 import Foundation
 import SwiftUI
+import FirebaseAuth
 
 @Observable
 class RegisterViewModel {
@@ -15,5 +16,13 @@ class RegisterViewModel {
     var email = ""
     var showPassword = false
     var password = ""
+    
+    func signup() async {
+        do {
+            let result = try await Auth.auth().createUser(withEmail: email, password: password)
+        } catch {
+            
+        }
+    }
     
 }
