@@ -18,8 +18,10 @@ class RegisterViewModel {
     var showPassword = false
     var password = ""
     var isLoading = false
+    var errorMessage = ""
+    var presentAlert = false
     
-    func signup() async {
+    func signup() async -> Bool {
         do {
             isLoading = true
             let result = try await Auth.auth().createUser(withEmail: email, password: password)
@@ -30,8 +32,22 @@ class RegisterViewModel {
             ]
             try await Firestore.firestore().collection("users").document(userId).setData(userData)
             isLoading = false
-        } catch {
+            return true
+        } catch(let error) {
+            errorMessage = "Login Failed"
+            if let authErrorCode = AuthErrorCode(rawValue: error._code) {
+                switch authErrorCode {
+                case .emailAlreadyInUse:
+                    errorMessage = "Email already in Use"
+                case .invalidEmail:
+                    errorMessage = "Invalid Email"
+                default:
+                    break
+                }
+            }
             isLoading = false
+            presentAlert = true
+            return false
         }
     }
     
