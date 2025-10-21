@@ -9,7 +9,12 @@ import SwiftUI
 
 struct LoadingComponentView: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        ZStack {
+            Color.black.opacity(0.4)
+            ProgressView()
+                .tint(.white)
+        }
+        .ignoresSafeArea()
     }
 }
 

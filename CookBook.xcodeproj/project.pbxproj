@@ -31,6 +31,7 @@
 		8EC386FB2EA39EB900461B20 /* ReceipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC386FA2EA39EB900461B20 /* ReceipeDetailView.swift */; };
 		8EC386FD2EA3A82100461B20 /* AddReceipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC386FC2EA3A82100461B20 /* AddReceipeView.swift */; };
 		8EE827242EA64F2F006E7BDC /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8EE827232EA64F2F006E7BDC /* GoogleService-Info.plist */; };
+		8EEB522A2EA759BD007F9015 /* LoadingComponentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EEB52292EA759BD007F9015 /* LoadingComponentView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -56,6 +57,7 @@
 		8EC386FA2EA39EB900461B20 /* ReceipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceipeDetailView.swift; sourceTree = "<group>"; };
 		8EC386FC2EA3A82100461B20 /* AddReceipeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddReceipeView.swift; sourceTree = "<group>"; };
 		8EE827232EA64F2F006E7BDC /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		8EEB52292EA759BD007F9015 /* LoadingComponentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingComponentView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -160,6 +162,7 @@
 				8E5A43DC2EA0CD8B002D0716 /* PasswordComponentView.swift */,
 				8E6365C02EA4E876001A19A9 /* CapsuleTextFieldStyle.swift */,
 				8E6365C22EA51DF9001A19A9 /* PrimaryButtonStyle.swift */,
+				8EEB52292EA759BD007F9015 /* LoadingComponentView.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -267,6 +270,7 @@
 				8EC386FB2EA39EB900461B20 /* ReceipeDetailView.swift in Sources */,
 				20FA154B2B9A788F00C835F0 /* CookBookApp.swift in Sources */,
 				8E5A43DF2EA100C3002D0716 /* RegisterViewModel.swift in Sources */,
+				8EEB522A2EA759BD007F9015 /* LoadingComponentView.swift in Sources */,
 				8E5A43E22EA1075D002D0716 /* SessionManager.swift in Sources */,
 				8E5A43DD2EA0CD8B002D0716 /* PasswordComponentView.swift in Sources */,
 			);
