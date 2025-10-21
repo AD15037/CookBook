@@ -18,6 +18,9 @@
 		8E4B409E2E9F92AA004210FE /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4B409D2E9F92AA004210FE /* RegisterView.swift */; };
 		8E4B40A12E9FAEDB004210FE /* AuthTextFieldStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4B40A02E9FAEDB004210FE /* AuthTextFieldStyle.swift */; };
 		8E4EE0302EA24E1000E9AE41 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4EE02F2EA24E1000E9AE41 /* HomeViewModel.swift */; };
+		8E5712BA2EA6A40E00AB04A4 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 8E5712B92EA6A40E00AB04A4 /* FirebaseAuth */; };
+		8E5712BC2EA6A40E00AB04A4 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 8E5712BB2EA6A40E00AB04A4 /* FirebaseFirestore */; };
+		8E5712BE2EA6A40E00AB04A4 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 8E5712BD2EA6A40E00AB04A4 /* FirebaseStorage */; };
 		8E5A43DD2EA0CD8B002D0716 /* PasswordComponentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43DC2EA0CD8B002D0716 /* PasswordComponentView.swift */; };
 		8E5A43DF2EA100C3002D0716 /* RegisterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43DE2EA100C3002D0716 /* RegisterViewModel.swift */; };
 		8E5A43E22EA1075D002D0716 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A43E12EA1075D002D0716 /* SessionManager.swift */; };
@@ -60,6 +63,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8E5712BA2EA6A40E00AB04A4 /* FirebaseAuth in Frameworks */,
+				8E5712BC2EA6A40E00AB04A4 /* FirebaseFirestore in Frameworks */,
+				8E5712BE2EA6A40E00AB04A4 /* FirebaseStorage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -183,6 +189,9 @@
 			);
 			name = CookBook;
 			packageProductDependencies = (
+				8E5712B92EA6A40E00AB04A4 /* FirebaseAuth */,
+				8E5712BB2EA6A40E00AB04A4 /* FirebaseFirestore */,
+				8E5712BD2EA6A40E00AB04A4 /* FirebaseStorage */,
 			);
 			productName = CookBook;
 			productReference = 20FA15472B9A788F00C835F0 /* CookBook.app */;
@@ -213,6 +222,7 @@
 			);
 			mainGroup = 20FA153E2B9A788F00C835F0;
 			packageReferences = (
+				8E5712B82EA6A40E00AB04A4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
 			);
 			productRefGroup = 20FA15482B9A788F00C835F0 /* Products */;
 			projectDirPath = "";
@@ -464,6 +474,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8E5712B82EA6A40E00AB04A4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.4.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8E5712B92EA6A40E00AB04A4 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8E5712B82EA6A40E00AB04A4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		8E5712BB2EA6A40E00AB04A4 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8E5712B82EA6A40E00AB04A4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		8E5712BD2EA6A40E00AB04A4 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8E5712B82EA6A40E00AB04A4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 20FA153F2B9A788F00C835F0 /* Project object */;
 }
