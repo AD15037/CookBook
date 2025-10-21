@@ -28,7 +28,9 @@ struct RegisterView: View {
                 .font(.system(size: 15))
             PasswordComponentView(showPassword: $viewModel.showPassword, password: $viewModel.password)
             Button {
-                
+                Task {
+                    await viewModel.signup()
+                }
             } label: {
                 Text("Sign Up")
             }
