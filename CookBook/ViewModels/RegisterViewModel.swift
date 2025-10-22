@@ -21,12 +21,12 @@ class RegisterViewModel {
     var errorMessage = ""
     var presentAlert = false
     
-    func signup() async -> Bool {
+    func signup() async -> User? {
         
         guard validateUsername() else {
             errorMessage = "Username must be Greater than 3 characters and Less than 25 characters."
             presentAlert = true
-            return false
+            return nil
         }
         
         isLoading = true
@@ -35,14 +35,14 @@ class RegisterViewModel {
             errorMessage = "Something has gone wrong. Please try again later."
             presentAlert = true
             isLoading = false
-            return false
+            return nil
         }
         
         guard usernameDocuments.documents.count == 0 else {
             errorMessage = "Username already exists."
             presentAlert = true
             isLoading = false
-            return false
+            return nil
         }
         
         do {
@@ -52,7 +52,7 @@ class RegisterViewModel {
             let user = User(id: userId, username: username, email: email)
             try Firestore.firestore().collection("users").document(userId).setData(from: user)
             isLoading = false
-            return true
+            return user
         } catch(let error) {
             errorMessage = "Login Failed"
             if let authErrorCode = AuthErrorCode(rawValue: error._code) {
@@ -69,7 +69,7 @@ class RegisterViewModel {
             }
             isLoading = false
             presentAlert = true
-            return false
+            return nil
         }
     }
     

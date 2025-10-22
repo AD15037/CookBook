@@ -12,5 +12,6 @@ import SwiftUI
 class SessionManager {
     
     var sessionState: SessionState = .loggedOut
+    var currentUser: User?
     
 }
