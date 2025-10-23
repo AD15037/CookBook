@@ -54,7 +54,7 @@ class RegisterViewModel {
             isLoading = false
             return user
         } catch(let error) {
-            errorMessage = "Login Failed"
+            errorMessage = "Sign Up Failed"
             if let authErrorCode = AuthErrorCode(rawValue: error._code) {
                 switch authErrorCode {
                 case .emailAlreadyInUse:
