@@ -22,6 +22,9 @@ struct AddReceipeView: View {
                     .frame(height: 200)
                 Image(systemName: "photo.fill")
             }
+            .onTapGesture {
+                viewModel.showImageOptions = true
+            }
             Text("Receipe Name")
                 .font(.system(size: 15, weight: .semibold))
                 .padding(.top)
@@ -60,6 +63,18 @@ struct AddReceipeView: View {
             Spacer()
         }
         .padding(.horizontal)
+        .confirmationDialog("Upload an Image to your Receipe", isPresented: $viewModel.showImageOptions, titleVisibility: .visible) {
+            Button {
+                
+            } label: {
+                Text("Upload from Library")
+            }
+            Button {
+                
+            } label: {
+                Text("Upload from Camera")
+            }
+        }
     }
 }
 

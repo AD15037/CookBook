@@ -14,5 +14,6 @@ class AddReceipeViewModel {
     var receipeName = ""
     var preparationTime = 0
     var instructions = ""
+    var showImageOptions = false
     
 }
