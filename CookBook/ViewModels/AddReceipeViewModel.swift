@@ -15,5 +15,7 @@ class AddReceipeViewModel {
     var preparationTime = 0
     var instructions = ""
     var showImageOptions = false
+    var showLibrary = false
+    var displayedReceipeImage: Image?
     
 }

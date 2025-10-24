@@ -6,10 +6,12 @@
 //
 
 import SwiftUI
+import PhotosUI
 
 struct AddReceipeView: View {
     
     @State var viewModel = AddReceipeViewModel()
+    @StateObject var imageLoaderViewModel = ImageLoaderViewModel()
     
     var body: some View {
         VStack(alignment: .leading) {
@@ -17,10 +19,21 @@ struct AddReceipeView: View {
                 .font(.system(size: 26, weight: .bold))
                 .padding(.top, 20)
             ZStack {
-                RoundedRectangle(cornerRadius: 6)
-                    .fill(Color.primaryFormEntry)
-                    .frame(height: 200)
-                Image(systemName: "photo.fill")
+                ZStack {
+                    RoundedRectangle(cornerRadius: 6)
+                        .fill(Color.primaryFormEntry)
+                        .frame(height: 200)
+                    Image(systemName: "photo.fill")
+                }
+                if let displayedReceipeImage = viewModel.displayedReceipeImage {
+                    
+                    displayedReceipeImage
+                        .resizable()
+                        .aspectRatio(contentMode: .fill)
+                        .frame(height: 200)
+                        .clipShape(RoundedRectangle(cornerRadius: 6))
+                        .clipped()
+                }
             }
             .onTapGesture {
                 viewModel.showImageOptions = true
@@ -63,9 +76,15 @@ struct AddReceipeView: View {
             Spacer()
         }
         .padding(.horizontal)
+        .photosPicker(isPresented: $viewModel.showLibrary, selection: $imageLoaderViewModel.imageSelection, matching: .images, photoLibrary: .shared())
+        .onChange(of: imageLoaderViewModel.imageToUpload, { _, newValue in
+            if let newValue = newValue {
+                viewModel.displayedReceipeImage = Image(uiImage: newValue)
+            }
+        })
         .confirmationDialog("Upload an Image to your Receipe", isPresented: $viewModel.showImageOptions, titleVisibility: .visible) {
             Button {
-                
+                viewModel.showLibrary = true
             } label: {
                 Text("Upload from Library")
             }

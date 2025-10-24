@@ -33,6 +33,7 @@
 		8EC386FD2EA3A82100461B20 /* AddReceipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC386FC2EA3A82100461B20 /* AddReceipeView.swift */; };
 		8EE827242EA64F2F006E7BDC /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8EE827232EA64F2F006E7BDC /* GoogleService-Info.plist */; };
 		8EEB522A2EA759BD007F9015 /* LoadingComponentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EEB52292EA759BD007F9015 /* LoadingComponentView.swift */; };
+		8EECB21A2EAB906200A32903 /* ImageLoaderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EECB2192EAB906200A32903 /* ImageLoaderViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -60,6 +61,7 @@
 		8EC386FC2EA3A82100461B20 /* AddReceipeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddReceipeView.swift; sourceTree = "<group>"; };
 		8EE827232EA64F2F006E7BDC /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		8EEB52292EA759BD007F9015 /* LoadingComponentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingComponentView.swift; sourceTree = "<group>"; };
+		8EECB2192EAB906200A32903 /* ImageLoaderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageLoaderViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -143,6 +145,7 @@
 				8E4B409D2E9F92AA004210FE /* RegisterView.swift */,
 				8EC386FA2EA39EB900461B20 /* ReceipeDetailView.swift */,
 				8EC386FC2EA3A82100461B20 /* AddReceipeView.swift */,
+				8EECB2192EAB906200A32903 /* ImageLoaderViewModel.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -265,6 +268,7 @@
 				8E6365C32EA51DF9001A19A9 /* PrimaryButtonStyle.swift in Sources */,
 				8E6365C12EA4E876001A19A9 /* CapsuleTextFieldStyle.swift in Sources */,
 				8E4B409E2E9F92AA004210FE /* RegisterView.swift in Sources */,
+				8EECB21A2EAB906200A32903 /* ImageLoaderViewModel.swift in Sources */,
 				8E5A43E42EA1084D002D0716 /* SessionState.swift in Sources */,
 				8E6365C52EA521CC001A19A9 /* AddReceipeViewModel.swift in Sources */,
 				8EC386FD2EA3A82100461B20 /* AddReceipeView.swift in Sources */,
