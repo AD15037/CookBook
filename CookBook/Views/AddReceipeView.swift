@@ -94,6 +94,11 @@ struct AddReceipeView: View {
                 Text("Upload from Camera")
             }
         }
+        .fullScreenCover(isPresented: $viewModel.showCamera) {
+            CameraPicker { image in
+                viewModel.displayedReceipeImage = Image(uiImage: image)
+            }
+        }
     }
 }
 

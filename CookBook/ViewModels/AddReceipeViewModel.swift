@@ -17,5 +17,6 @@ class AddReceipeViewModel {
     var showImageOptions = false
     var showLibrary = false
     var displayedReceipeImage: Image?
+    var showCamera = false
     
 }

@@ -13,6 +13,7 @@
 		20FA157D2B9B344500C835F0 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20FA157C2B9B344500C835F0 /* Colors.xcassets */; };
 		20FA15DB2B9BC32B00C835F0 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20FA15DA2B9BC32B00C835F0 /* HomeView.swift */; };
 		20FA15DF2B9BC4C100C835F0 /* Receipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20FA15DE2B9BC4C100C835F0 /* Receipe.swift */; };
+		8E2871782EACA79700B4FEEA /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E2871772EACA79700B4FEEA /* CameraPicker.swift */; };
 		8E4B40992E9F8BA1004210FE /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4B40982E9F8BA1004210FE /* LoginView.swift */; };
 		8E4B409C2E9F91AE004210FE /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4B409B2E9F91AE004210FE /* LoginViewModel.swift */; };
 		8E4B409E2E9F92AA004210FE /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4B409D2E9F92AA004210FE /* RegisterView.swift */; };
@@ -44,6 +45,7 @@
 		20FA157C2B9B344500C835F0 /* Colors.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Colors.xcassets; sourceTree = "<group>"; };
 		20FA15DA2B9BC32B00C835F0 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		20FA15DE2B9BC4C100C835F0 /* Receipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Receipe.swift; sourceTree = "<group>"; };
+		8E2871772EACA79700B4FEEA /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
 		8E4B40982E9F8BA1004210FE /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
 		8E4B409B2E9F91AE004210FE /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
 		8E4B409D2E9F92AA004210FE /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
@@ -98,6 +100,7 @@
 		20FA15492B9A788F00C835F0 /* CookBook */ = {
 			isa = PBXGroup;
 			children = (
+				8E2871762EACA78800B4FEEA /* Utility */,
 				8E5A43E02EA1073F002D0716 /* Managers */,
 				8E4B409F2E9FAE83004210FE /* Components */,
 				8E4B409A2E9F9198004210FE /* ViewModels */,
@@ -148,6 +151,14 @@
 				8EECB2192EAB906200A32903 /* ImageLoaderViewModel.swift */,
 			);
 			path = Views;
+			sourceTree = "<group>";
+		};
+		8E2871762EACA78800B4FEEA /* Utility */ = {
+			isa = PBXGroup;
+			children = (
+				8E2871772EACA79700B4FEEA /* CameraPicker.swift */,
+			);
+			path = Utility;
 			sourceTree = "<group>";
 		};
 		8E4B409A2E9F9198004210FE /* ViewModels */ = {
@@ -271,6 +282,7 @@
 				8EECB21A2EAB906200A32903 /* ImageLoaderViewModel.swift in Sources */,
 				8E5A43E42EA1084D002D0716 /* SessionState.swift in Sources */,
 				8E6365C52EA521CC001A19A9 /* AddReceipeViewModel.swift in Sources */,
+				8E2871782EACA79700B4FEEA /* CameraPicker.swift in Sources */,
 				8EC386FD2EA3A82100461B20 /* AddReceipeView.swift in Sources */,
 				8E4B409C2E9F91AE004210FE /* LoginViewModel.swift in Sources */,
 				8E4EE0302EA24E1000E9AE41 /* HomeViewModel.swift in Sources */,
