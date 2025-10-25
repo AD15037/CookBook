@@ -89,7 +89,7 @@ struct AddReceipeView: View {
                 Text("Upload from Library")
             }
             Button {
-                
+                viewModel.showCamera = true
             } label: {
                 Text("Upload from Camera")
             }
