@@ -14,6 +14,7 @@
 		20FA15DB2B9BC32B00C835F0 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20FA15DA2B9BC32B00C835F0 /* HomeView.swift */; };
 		20FA15DF2B9BC4C100C835F0 /* Receipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20FA15DE2B9BC4C100C835F0 /* Receipe.swift */; };
 		8E2871782EACA79700B4FEEA /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E2871772EACA79700B4FEEA /* CameraPicker.swift */; };
+		8E28717C2EACF47C00B4FEEA /* ProgressComponentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E28717B2EACF47C00B4FEEA /* ProgressComponentView.swift */; };
 		8E4B40992E9F8BA1004210FE /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4B40982E9F8BA1004210FE /* LoginView.swift */; };
 		8E4B409C2E9F91AE004210FE /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4B409B2E9F91AE004210FE /* LoginViewModel.swift */; };
 		8E4B409E2E9F92AA004210FE /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4B409D2E9F92AA004210FE /* RegisterView.swift */; };
@@ -46,6 +47,7 @@
 		20FA15DA2B9BC32B00C835F0 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		20FA15DE2B9BC4C100C835F0 /* Receipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Receipe.swift; sourceTree = "<group>"; };
 		8E2871772EACA79700B4FEEA /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
+		8E28717B2EACF47C00B4FEEA /* ProgressComponentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressComponentView.swift; sourceTree = "<group>"; };
 		8E4B40982E9F8BA1004210FE /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
 		8E4B409B2E9F91AE004210FE /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
 		8E4B409D2E9F92AA004210FE /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
@@ -180,6 +182,7 @@
 				8E6365C02EA4E876001A19A9 /* CapsuleTextFieldStyle.swift */,
 				8E6365C22EA51DF9001A19A9 /* PrimaryButtonStyle.swift */,
 				8EEB52292EA759BD007F9015 /* LoadingComponentView.swift */,
+				8E28717B2EACF47C00B4FEEA /* ProgressComponentView.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -289,6 +292,7 @@
 				8EC386FB2EA39EB900461B20 /* ReceipeDetailView.swift in Sources */,
 				20FA154B2B9A788F00C835F0 /* CookBookApp.swift in Sources */,
 				8E5A43DF2EA100C3002D0716 /* RegisterViewModel.swift in Sources */,
+				8E28717C2EACF47C00B4FEEA /* ProgressComponentView.swift in Sources */,
 				8EEB522A2EA759BD007F9015 /* LoadingComponentView.swift in Sources */,
 				8E5A43E22EA1075D002D0716 /* SessionManager.swift in Sources */,
 				8E5A43DD2EA0CD8B002D0716 /* PasswordComponentView.swift in Sources */,
@@ -430,6 +434,8 @@
 				DEVELOPMENT_ASSET_PATHS = "\"CookBook/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "CookBook would like to use your Camera to take pictures of your Receipes";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Cookbook would like access to your Photo Library to upload images of your receipes";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -458,6 +464,8 @@
 				DEVELOPMENT_ASSET_PATHS = "\"CookBook/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "CookBook would like to use your Camera to take pictures of your Receipes";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Cookbook would like access to your Photo Library to upload images of your receipes";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
