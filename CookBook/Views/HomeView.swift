@@ -25,6 +25,12 @@ struct HomeView: View {
         }
     }
     
+    let columns = [
+        GridItem(.flexible(), spacing: 10),
+        GridItem(.flexible(), spacing: 10),
+        GridItem(.flexible(), spacing: 10)
+    ]
+    
     let spacing: CGFloat = 5
     let padding: CGFloat = 5
     
@@ -40,17 +46,25 @@ struct HomeView: View {
     var body: some View {
         NavigationStack {
             VStack {
-                HStack(spacing: spacing) {
-                    
-                    ForEach(0...2, id: \.self) { index in
-                        NavigationLink {
-                            ReceipeDetailView(receipe: Receipe.mockReceipes[index])
-                        } label: {
-                            ReceipeRow(receipe: Receipe.mockReceipes[index])
+                ScrollView {
+                    LazyVGrid(columns: columns) {
+                        ForEach(Receipe.mockReceipes) { receipe in
+                            ReceipeRow(receipe: receipe)
                         }
                     }
+                    .padding(padding)
                 }
-                .padding(.horizontal, padding)
+//                HStack(spacing: spacing) {
+//                    
+//                    ForEach(0...2, id: \.self) { index in
+//                        NavigationLink {
+//                            ReceipeDetailView(receipe: Receipe.mockReceipes[index])
+//                        } label: {
+//                            ReceipeRow(receipe: Receipe.mockReceipes[index])
+//                        }
+//                    }
+//                }
+//                .padding(.horizontal, padding)
                 Spacer()
                 Button {
                     viewModel.showAddReceipeView = true
