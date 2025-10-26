@@ -79,7 +79,7 @@ struct AddReceipeView: View {
                     .clipShape(RoundedRectangle(cornerRadius: 10))
                 Button {
                     Task {
-                        await viewModel.upload()
+                        await viewModel.addReceipe()
                     }
                 } label: {
                     Text("Add Receipe")

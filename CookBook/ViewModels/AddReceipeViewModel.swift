@@ -9,6 +9,7 @@ import Foundation
 import SwiftUI
 import FirebaseStorage
 import FirebaseAuth
+import FirebaseFirestore
 
 @Observable
 class AddReceipeViewModel {
@@ -24,16 +25,41 @@ class AddReceipeViewModel {
     var uploadProgress: Float = 0
     var isUploading = false
     
-    func upload() async {
+    func addReceipe() async {
+        guard let userId = Auth.auth().currentUser?.uid else {
+            return
+        }
+        guard receipeName.count >= 2 else {
+            return
+        }
+        guard instructions.count >= 5 else {
+            return
+        }
+        guard preparationTime != 0 else {
+            return
+        }
+        guard let imageURL = await upload() else {
+            return
+        }
+        let ref = Firestore.firestore().collection("receipes").document()
+        let receipe = Receipe(id: ref.documentID, name: receipeName, image: imageURL.absoluteString, instructions: instructions, time: preparationTime, userId: userId)
+        do {
+            try Firestore.firestore().collection("receipes").document(ref.documentID).setData(from: receipe)
+        } catch {
+            
+        }
+    }
+    
+    func upload() async -> URL? {
         //We have to specify the folders(Path) where we want to store our Image
         //Example :- images/userId/image.jpg
         
         guard let userId = Auth.auth().currentUser?.uid else {
-            return
+            return nil
         }
         guard let receipeImage = receipeImage,
         let imageData = receipeImage.jpegData(compressionQuality: 0.7) else {
-            return
+            return nil
         }
         
         let imageID = UUID().uuidString.lowercased().replacingOccurrences(of: "-", with: "_")
@@ -53,8 +79,11 @@ class AddReceipeViewModel {
                 }
             }
             isUploading = false
+            let downloadURL = try await storageRef.downloadURL()
+            return downloadURL
         } catch {
             isUploading = false
+            return nil
         }
     }
     
