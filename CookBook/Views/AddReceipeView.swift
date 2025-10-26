@@ -21,6 +21,7 @@ struct AddReceipeView: View {
     
     @State var viewModel = AddReceipeViewModel()
     @StateObject var imageLoaderViewModel = ImageLoaderViewModel()
+    @Environment(\.dismiss) var dismiss
     
     var body: some View {
         ZStack {
@@ -79,7 +80,15 @@ struct AddReceipeView: View {
                     .clipShape(RoundedRectangle(cornerRadius: 10))
                 Button {
                     Task {
-                        await viewModel.addReceipe()
+                        if let imageURL = await viewModel.upload() {
+                            viewModel.addReceipe(imageURL: imageURL) { success in
+                                if success {
+                                    dismiss()
+                                }
+                            }
+                            
+                        }
+                        
                     }
                 } label: {
                     Text("Add Receipe")
@@ -120,6 +129,17 @@ struct AddReceipeView: View {
                 LoadingComponentView()
             }
         }
+        .alert(viewModel.alertTitle, isPresented: $viewModel.showAlert) {
+            Button {
+                
+            } label: {
+                Text("OK")
+            }
+
+        } message: {
+            Text(viewModel.alertMessage)
+        }
+
     }
 }
 
