@@ -24,6 +24,7 @@ class AddReceipeViewModel {
     var showCamera = false
     var uploadProgress: Float = 0
     var isUploading = false
+    var isLoading = false
     
     func addReceipe() async {
         guard let userId = Auth.auth().currentUser?.uid else {
@@ -41,12 +42,18 @@ class AddReceipeViewModel {
         guard let imageURL = await upload() else {
             return
         }
+        isLoading = true
         let ref = Firestore.firestore().collection("receipes").document()
         let receipe = Receipe(id: ref.documentID, name: receipeName, image: imageURL.absoluteString, instructions: instructions, time: preparationTime, userId: userId)
         do {
-            try Firestore.firestore().collection("receipes").document(ref.documentID).setData(from: receipe)
+            try Firestore.firestore().collection("receipes").document(ref.documentID).setData(from: receipe) { error in
+                if let error = error {
+                    print(error.localizedDescription)
+                }
+                self.isLoading = false
+            }
         } catch {
-            
+            isLoading = false
         }
     }
     
