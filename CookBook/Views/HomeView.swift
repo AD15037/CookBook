@@ -56,7 +56,11 @@ struct HomeView: View {
                 ScrollView {
                     LazyVGrid(columns: columns) {
                         ForEach(viewModel.receipes) { receipe in
-                            ReceipeRow(receipe: receipe)
+                            NavigationLink {
+                                ReceipeDetailView(receipe: receipe)
+                            } label: {
+                                ReceipeRow(receipe: receipe)
+                            }
                         }
                     }
                     .padding(padding)
