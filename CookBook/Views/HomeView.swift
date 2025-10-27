@@ -48,7 +48,7 @@ struct HomeView: View {
             VStack {
                 ScrollView {
                     LazyVGrid(columns: columns) {
-                        ForEach(Receipe.mockReceipes) { receipe in
+                        ForEach(viewModel.receipes) { receipe in
                             ReceipeRow(receipe: receipe)
                         }
                     }
@@ -96,6 +96,9 @@ struct HomeView: View {
                     
                 }
             }
+        }
+        .task {
+            await viewModel.fetchReceipes()
         }
         .sheet(isPresented: $viewModel.showAddReceipeView) {
             AddReceipeView()
