@@ -12,12 +12,19 @@ struct HomeView: View {
     
     fileprivate func ReceipeRow(receipe: Receipe) -> some View {
         VStack(alignment: .leading) {
-            Image(receipe.image)
-                .resizable()
-                .aspectRatio(contentMode: .fill)
+            
+            AsyncImage(url: URL(string: receipe.image)) { image in
+                image.resizable()
+                    .aspectRatio(contentMode: .fill)
+                    .frame(width: itemWidth, height: itemHeight)
+                    .clipShape(RoundedRectangle(cornerRadius: 8))
+                    .clipped()
+            } placeholder: {
+                VStack {
+                    ProgressView()
+                }
                 .frame(width: itemWidth, height: itemHeight)
-                .clipShape(RoundedRectangle(cornerRadius: 8))
-                .clipped()
+            }
             Text(receipe.name)
                 .lineLimit(1)
                 .font(.system(size: 15, weight: .semibold))
@@ -31,8 +38,8 @@ struct HomeView: View {
         GridItem(.flexible(), spacing: 10)
     ]
     
-    let spacing: CGFloat = 5
-    let padding: CGFloat = 5
+    let spacing: CGFloat = 10
+    let padding: CGFloat = 10
     
     var itemWidth: CGFloat {
         let screenWidth = UIScreen.main.bounds.width
