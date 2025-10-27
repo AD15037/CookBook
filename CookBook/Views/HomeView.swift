@@ -65,17 +65,6 @@ struct HomeView: View {
                     }
                     .padding(padding)
                 }
-//                HStack(spacing: spacing) {
-//                    
-//                    ForEach(0...2, id: \.self) { index in
-//                        NavigationLink {
-//                            ReceipeDetailView(receipe: Receipe.mockReceipes[index])
-//                        } label: {
-//                            ReceipeRow(receipe: Receipe.mockReceipes[index])
-//                        }
-//                    }
-//                }
-//                .padding(.horizontal, padding)
                 Spacer()
                 Button {
                     viewModel.showAddReceipeView = true
